@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img, video, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: #100702;
+  color: #ffffff;
+}
+
+/* Shared helpers carried over from the HOI site so the games look identical. */
+.container {
+  max-width: 1600px;
+  width: 100%;
+  padding-left: clamp(1rem, 6vw, 6rem);
+  padding-right: clamp(1rem, 6vw, 6rem);
+}
+
+.description {
+  font-family: 'Barlow';
+  font-size: clamp(14px, 1.04vw, 20px);
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+.eyebrow-text {
+  font-family: 'Barlow';
+  font-weight: 500;
+  font-size: clamp(12px, 0.88vw, 17px);
+  letter-spacing: 0;
+}
+
+.section-heading {
+  font-family: 'Bebas Neue';
+  font-size: clamp(28px, 3.02vw, 58px);
+  letter-spacing: 0.01em;
+  width: 100%;
+  line-height: 1.05;
+}
